@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # dts.py
 #
-# DateTimeSpam - The CLI tool is designed to display the date and time on a clean screen.
+# DateTimeSpam - CLI tool is designed to display the DATE and TIME (in 24H format) on a clean screen.
 #
 # Version:    0.0v
 # Author:     dlsnansk
@@ -25,7 +25,7 @@ def main():
         # YOU can add ESC and Ctrl+C check
         # clear screen if user write or press something
         
-        now=dt.datetime.now().strftime('[ %H:%M:%S ] - [ %m.%d.%Y ]')
+        now=dt.datetime.now().strftime('[ %H:%M:%S ] - [ %d.%m.%Y ]')
         print(f'{nv}{now}', end='\r')
 
 try:
