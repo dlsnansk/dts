@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
 # dts.py
-# DTS - CLI utility that shows DATE-n-TIME on clear screen
+#
+# DateTimeSpam - The CLI tool is designed to display the date and time on a clean screen.
+#
+# Version:    0.0v
+# Author:     dlsnansk
+# License:    SL-00
 
+
+# import keyboard as k
 import datetime as dt
 import time as t
 import sys, os
@@ -12,23 +19,18 @@ v='\033[?25h'
 def cl():
     os.system('cls'if os.name=='nt'else'clear')
 
+
 def main():
-    try:
-        print(nv,end='')
-        while True:
-            cl()
-            time=dt.datetime.now().strftime('%I:%M %p')
-            date=dt.datetime.now().strftime('%m.%d.%Y')
-            now=f'''
-   {time}
-  {date}'''
-            print(now,end='\r')
-            t.sleep(1)
-            
-    except KeyboardInterrupt:
-        print(f'\n{v}DTS has been stopped')
-        sys.exit()
-    except Exception as e:
-        print(f'\n{v}[ERROR] -> {e}')
-        sys.exit()
-main()
+    while True:
+        # YOU can add ESC and Ctrl+C check
+        # clear screen if user write or press something
+        
+        now=dt.datetime.now().strftime('[ %H:%M:%S ] - [ %m.%d.%Y ]')
+        print(f'{nv}{now}', end='\r')
+
+try:
+    main()
+except KeyboardInterrupt:
+    print(f'{v}DTS has been stopped... ')
+except Exception as e:
+    print(f'{v}[ERROR] -> {e}')
