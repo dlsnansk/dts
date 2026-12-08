@@ -1,7 +1,7 @@
 # dts.py
-# DateTimeSpam - CLI tool is designed to display the DATE and TIME (in 24H format) on a clean screen.
+# Date-Time-Spam - CLI util that displays the DATE and TIME (in 24-hour format) on a cleared screen.
 ---
-[TIME_FORMAT] -> [ HOUR:MINUTE:SENCOND ]
+[TIME_FORMAT] -> [ HOUR:MINUTE:SECOND ]
 ---
 [DATE_FORMAT] -> [ DAY.MONTH.YEAR ]
 ---
