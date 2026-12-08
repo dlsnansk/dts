@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 # dts.py
 #
-# DateTimeSpam - CLI tool is designed to display the DATE and TIME (in 24H format) on a clean screen.
+# Date-Time-Spam - CLI util that displays the DATE and TIME (in 24-hour format) on a cleared screen.
 #
 # Version:    0.0v
 # Author:     dlsnansk
 # License:    SL-00
 
 
-# import keyboard as k
 import datetime as dt
 import time as t
 import sys, os
@@ -16,21 +15,21 @@ import sys, os
 nv='\033[?25l'
 v='\033[?25h'
 
+
 def cl():
-    os.system('cls'if os.name=='nt'else'clear')
+  os.system('cls'if os.name=='nt'else 'clear')
 
 
 def main():
-    while True:
-        # YOU can add ESC and Ctrl+C check
-        # clear screen if user write or press something
-        
-        now=dt.datetime.now().strftime('[ %H:%M:%S ] - [ %d.%m.%Y ]')
-        print(f'{nv}{now}', end='\r')
+  cl()
+
+  while True:
+    now=dt.datetime.now().strftime('[ %H:%M:%S ] - [ %d.%m.%Y ]')
+    print(f'{nv}{now}', end='\r')
 
 try:
-    main()
+  main()
 except KeyboardInterrupt:
-    print(f'{v}DTS has been stopped... ')
+  print(f'\n{v}[DTS] has been stopped...\n')
 except Exception as e:
-    print(f'{v}[ERROR] -> {e}')
+  print(f'\n{v}[ERROR] -> [{e}]\n')
