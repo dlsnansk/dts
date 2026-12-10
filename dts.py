@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # dts.py
-#
-# Date-Time-Spam - CLI util that displays the DATE and TIME (in 24-hour format) on a cleared screen.
+# [Date-Time-Spam]
+# [DTS] - CLI tool that displays the [DATE] and [TIME] (in 24-hour format) on a cleared screen.
 #
 # Version:    0.0v
 # Author:     dlsnansk
@@ -9,8 +9,8 @@
 
 
 import datetime as dt
-import time as t
 import sys, os
+
 
 nv='\033[?25l'
 v='\033[?25h'
